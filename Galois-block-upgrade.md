@@ -1,2 +1,3 @@
 - 1,252,434 upgrade EVM support
 - 1,824,404 upgrade MultiAddress support
+- 2,072,528 upgrade Transfer Limit support
